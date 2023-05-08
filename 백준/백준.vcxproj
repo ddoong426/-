@@ -136,8 +136,12 @@
     <ClInclude Include="백준 10171.h" />
     <ClInclude Include="백준 10172.h" />
     <ClInclude Include="백준 10430.h" />
-    <ClInclude Include="백준 10807(보류).h" />
+    <ClInclude Include="백준 10807.h" />
+    <ClInclude Include="백준 10810.h" />
+    <ClInclude Include="백준 10813.h" />
+    <ClInclude Include="백준 10818.h" />
     <ClInclude Include="백준 10869.h" />
+    <ClInclude Include="백준 10871.h" />
     <ClInclude Include="백준 10926.h" />
     <ClInclude Include="백준 10950.h" />
     <ClInclude Include="백준 10951.h" />
@@ -148,6 +152,7 @@
     <ClInclude Include="백준 11382.h" />
     <ClInclude Include="백준 1330.h" />
     <ClInclude Include="백준 14681.h" />
+    <ClInclude Include="백준 1546%28미완%29.h" />
     <ClInclude Include="백준 15552.h" />
     <ClInclude Include="백준 18108.h" />
     <ClInclude Include="백준 2438.h" />
@@ -157,10 +162,13 @@
     <ClInclude Include="백준 25304.h" />
     <ClInclude Include="백준 25314.h" />
     <ClInclude Include="백준 2557.h" />
+    <ClInclude Include="백준 2562.h" />
     <ClInclude Include="백준 2588.h" />
     <ClInclude Include="백준 2739.h" />
     <ClInclude Include="백준 2753.h" />
     <ClInclude Include="백준 2884.h" />
+    <ClInclude Include="백준 3052%28잘모름%29.h" />
+    <ClInclude Include="백준 5597.h" />
     <ClInclude Include="백준 8393.h" />
     <ClInclude Include="백준 9498.h" />
   </ItemGroup>

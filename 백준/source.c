@@ -1,32 +1,22 @@
-﻿#include<stdio.h>
-int main() {
-	int n, v;
-	int sum = 0;
-	scanf("%d", &n);
-	int a[n];
+﻿#include <stdio.h>
+int main()
+{
+	int num1, number[1001], max = 0;
+	double num2 = 0;
+	scanf("%d", &num1);
 
-	for (int i = 0; i < n; i++) {
-		scanf("%d", &a[i]);
+	for (int i = 1; i <= num1; i++)
+	{
+		scanf("%f", &number[i]);
+		if (max <= number[i])
+		{
+		max = number[i];
+		}
 	}
-
-	scanf("%d", &v);
-	for (int j = 0; j < n; j++) {
-		if (v == a[j])
-			sum++;
+	for (int i = 1; i <= num1; i++)
+	{
+		num2 += (double)number[i] / max * 100;
 	}
-	printf("%d", sum);
+	printf("%.2lf", num2 / num1);
+	return 0;
 }
-
-
-
-
-
-// #include <stdio.h>
-// int main() 
-// {
-// 	int n;
-// 
-// 	scanf_s("%d", &n);
-// 	int array[n];
-// 	return 0;
-// }

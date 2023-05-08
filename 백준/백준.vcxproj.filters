@@ -116,7 +116,31 @@
     <ClInclude Include="백준 10951.h">
       <Filter>헤더 파일</Filter>
     </ClInclude>
-    <ClInclude Include="백준 10807(보류).h">
+    <ClInclude Include="백준 10807.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="백준 10871.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="백준 10818.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="백준 2562.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="백준 10810.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="백준 10813.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="백준 5597.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="백준 3052%28잘모름%29.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="백준 1546%28미완%29.h">
       <Filter>헤더 파일</Filter>
     </ClInclude>
   </ItemGroup>
